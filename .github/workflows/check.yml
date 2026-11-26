@@ -8,6 +8,8 @@ name: VPN Gate Node Check
 #     - cron: '*/30 * * * *'
 
 on:
+  schedule:
+    - cron: '0 22 * * *'   # UCT 22 点 = 北京时间次日 06：00
   workflow_dispatch:
     inputs:
       max_nodes:
